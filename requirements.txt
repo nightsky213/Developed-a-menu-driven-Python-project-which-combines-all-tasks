@@ -1,0 +1,4 @@
+python-dotenv
+twilio==9.*
+tweepy==4.*
+requests>=2.31.0
